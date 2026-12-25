@@ -111,7 +111,7 @@ under the License.
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-		<flink.hadoop.version>3.4.3</flink.hadoop.version>
+		<flink.hadoop.version>3.5.0</flink.hadoop.version>
 		<flink.XmxMax>3072m</flink.XmxMax>
 		<!-- XmxMax / forkCountITCase -->
 		<flink.XmxITCase>1536m</flink.XmxITCase>
@@ -146,7 +146,7 @@ under the License.
 		<scala.version>2.12.21</scala.version>
 		<scala.binary.version>2.12</scala.binary.version>
 		<!-- keep FlinkTestcontainersConfigurator.configureZookeeperContainer in sync -->
-		<zookeeper.version>3.7.2</zookeeper.version>
+		<zookeeper.version>3.8.6</zookeeper.version>
 		<!-- Project `flink-benchmarks` uses zk testing server in `curator-test` for performance
 		benchmark, please confirm it will not affect the benchmarks when the version is bumped. -->
 		<curator.version>5.4.0</curator.version>
@@ -167,7 +167,7 @@ under the License.
 		<protoc.version>4.32.1</protoc.version>
 		<!-- protoc used by protobuf-maven-plugin; set to PATH to use a local protoc, e.g. on riscv64. -->
 		<protobuf.compiler.version>${protoc.version}</protobuf.compiler.version>
-		<okhttp.version>3.14.9</okhttp.version>
+		<okhttp.version>4.9.2</okhttp.version>
 		<testcontainers.version>2.0.5</testcontainers.version>
 		<lz4.version>1.12.0</lz4.version>
 		<commons.io.version>2.15.1</commons.io.version>
@@ -230,8 +230,8 @@ under the License.
 		<!-- default value taken from https://docs.junit.org/snapshot/user-guide/#writing-tests-parallel-execution-config-properties -->
 		<test.dynamic.factor>1.0</test.dynamic.factor>
 		<test.unit.pattern>**/*Test.*,**/*Tests.*</test.unit.pattern>
-		<snappy.java.version>1.1.10.12</snappy.java.version>
-        <commons-lang3.version>3.18.0</commons-lang3.version>
+		<snappy.java.version>1.1.10.13</snappy.java.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
 		<rocksdb.version>8.10.0-ververica-1.0</rocksdb.version>
 	</properties>
 
